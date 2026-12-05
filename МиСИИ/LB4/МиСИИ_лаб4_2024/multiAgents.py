@@ -277,7 +277,7 @@ class AlphaBetaAgent(MultiAgentSearchAgent):
        
         _, action = self.alphaBeta(gameState, 0, 0, float('-inf'), float('inf'))
         return action
-    
+
     def alphaBeta(self, gameState, agentIndex, depth, alpha, beta):
         if gameState.isWin() or gameState.isLose() or depth == self.depth:
             return self.evaluationFunction(gameState), None
@@ -285,36 +285,36 @@ class AlphaBetaAgent(MultiAgentSearchAgent):
         numAgents = gameState.getNumAgents()
         legalActions = gameState.getLegalActions(agentIndex)
 
-        if agentIndex == 0:  # max
+        if agentIndex == 0:
             bestValue = float('-inf')
             bestAction = None
             for action in legalActions:
                 successor = gameState.generateSuccessor(agentIndex, action)
-                value, _ = self.alphaBeta(successor, 1, depth, alpha, beta)
+                nextAgent = (agentIndex + 1) % numAgents
+                nextDepth = depth + 1 if nextAgent == 0 else depth
+                value, _ = self.alphaBeta(successor, nextAgent, nextDepth, alpha, beta)
                 if value > bestValue:
                     bestValue = value
                     bestAction = action
                 alpha = max(alpha, bestValue)
-                if alpha >= beta:
-                    break   # ОТСЕЧЕНИЕ
+                if alpha > beta:
+                    break
             return bestValue, bestAction
-        else:  # min
+        
+        else:
             bestValue = float('inf')
             bestAction = None
             for action in legalActions:
                 successor = gameState.generateSuccessor(agentIndex, action)
-                nextAgent = agentIndex + 1
-                nextDepth = depth
-                if nextAgent == numAgents:
-                    nextAgent = 0
-                    nextDepth = depth + 1
+                nextAgent = (agentIndex + 1) % numAgents
+                nextDepth = depth + 1 if nextAgent == 0 else depth
                 value, _ = self.alphaBeta(successor, nextAgent, nextDepth, alpha, beta)
                 if value < bestValue:
                     bestValue = value
                     bestAction = action
                 beta = min(beta, bestValue)
-                if alpha >= beta:
-                    break   # ОТСЕЧЕНИЕ
+                if alpha > beta:
+                    break
             return bestValue, bestAction
 
 class ExpectimaxAgent(MultiAgentSearchAgent):

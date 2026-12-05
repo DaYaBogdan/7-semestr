@@ -253,8 +253,6 @@ def aStarSearch(problem, heuristic=nullHeuristic):
     while not OPEN.isEmpty():
         state, path, g = OPEN.pop()
 
-        if g > best_g.get(state, float('inf')): continue
-
         if problem.isGoalState(state): return path
 
         if state in CLOSED: continue
@@ -262,12 +260,11 @@ def aStarSearch(problem, heuristic=nullHeuristic):
         CLOSED.add(state)
 
         for succ, action, step_cost in problem.getSuccessors(state):
-            new_g = g + step_cost
             if succ in CLOSED: continue
-            if new_g < best_g.get(succ, float('inf')):
-                best_g[succ] = new_g
-                new_f = new_g + heuristic(succ, problem)
-                OPEN.update((succ, path + [action], new_g), new_f)
+            new_g = g + step_cost
+            best_g[succ] = new_g
+            new_f = new_g + heuristic(succ, problem)
+            OPEN.update((succ, path + [action], new_g), new_f)
 
     return None
 
