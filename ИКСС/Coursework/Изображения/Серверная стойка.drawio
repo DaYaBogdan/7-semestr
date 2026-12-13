@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Ry2F-BpjVfuglxAtQzwn">
+    <mxGraphModel dx="578" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rack" parent="1" style="strokeColor=#333333;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;outlineConnect=0;shadow=1;dashed=0;shape=mxgraph.rackGeneral.rackCabinet3;rackUnitSize=14.8;fillColor2=#f4f4f4;container=1;collapsible=0;childLayout=rack;allowGaps=1;marginLeft=33;marginRight=9;marginTop=21;marginBottom=22;textColor=#333333;numDisp=descend;labelPerimeter=1;" value="Стойка 19&#39;&#39; 42U (РПЗ, ком. 305)" vertex="1">
+          <mxGeometry height="660" width="220" x="300" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="vent" parent="rack" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;shape=mxgraph.rackGeneral.plate;fillColor=#a3c2c2;" value="Панель вентиляторов" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="21" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#e8e8e8;labelPosition=right;align=left;spacingLeft=15;" value="Заглушки" vertex="1">
+          <mxGeometry height="59.2" width="178" x="33" y="35.8" as="geometry" />
+        </mxCell>
+        <mxCell id="org1" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#d5e8d4;labelPosition=right;align=left;spacingLeft=15;" value="Органайзер кабельный" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="pp1" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPosition=right;align=left;spacingLeft=15;" value="Патч-панель (1 этаж)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="109.80000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="pp2" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPosition=right;align=left;spacingLeft=15;" value="Патч-панель (2 этаж)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="124.60000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="pp3" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.cat5e_rack_mount_patch_panel_24_ports;labelPosition=right;align=left;spacingLeft=15;" value="Патч-панель (3 этаж)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="139.4" as="geometry" />
+        </mxCell>
+        <mxCell id="org2" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#d5e8d4;labelPosition=right;align=left;spacingLeft=15;" value="Органайзер кабельный" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="154.20000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" parent="rack" style="shape=mxgraph.rack.cisco.cisco_catalyst_4928_10_gigabit_ethernet_switch;html=1;labelPosition=right;align=left;spacingLeft=15;fillColor=#ffffff;" value="Коммутатор Cisco 3560 (L3 ядро)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="169" as="geometry" />
+        </mxCell>
+        <mxCell id="WtBLMNnmsajAIHWjaN-f-2" parent="rack" style="shape=mxgraph.rack.cisco.cisco_catalyst_4928_10_gigabit_ethernet_switch;html=1;labelPosition=right;align=left;spacingLeft=15;fillColor=#ffffff;" value="Коммутатор Cisco 3560 (L3 ядро)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="183.8" as="geometry" />
+        </mxCell>
+        <mxCell id="opt" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#ffe6cc;labelPosition=right;align=left;spacingLeft=15;" value="Оптическая патч-панель (SC)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="198.60000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="org3" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#d5e8d4;labelPosition=right;align=left;spacingLeft=15;" value="Органайзер кабельный" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="213.4" as="geometry" />
+        </mxCell>
+        <mxCell id="rt" parent="rack" style="shape=mxgraph.rack.cisco.cisco_2911_integrated_services_router;html=1;labelPosition=right;align=left;spacingLeft=15;fillColor=#ffffff;" value="Маршрутизатор Cisco 2911" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="228.20000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="WtBLMNnmsajAIHWjaN-f-1" parent="rack" style="shape=mxgraph.rack.cisco.cisco_2911_integrated_services_router;html=1;labelPosition=right;align=left;spacingLeft=15;fillColor=#ffffff;" value="Маршрутизатор Cisco 2911" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="257.8" as="geometry" />
+        </mxCell>
+        <mxCell id="sw_srv" parent="rack" style="shape=mxgraph.rack.cisco.cisco_catalyst_4928_10_gigabit_ethernet_switch;html=1;labelPosition=right;align=left;spacingLeft=15;fillColor=#ffffff;" value="Коммутатор серверной фермы (Cisco 2960)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="287.40000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="ups" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#e1d5e7;labelPosition=right;align=left;spacingLeft=15;" value="ИБП" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="pdu" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#fff2cc;labelPosition=right;align=left;spacingLeft=15;" value="Блок розеток (PDU)" vertex="1">
+          <mxGeometry height="14.8" width="178" x="33" y="450.20000000000005" as="geometry" />
+        </mxCell>
+        <mxCell id="srv5" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.server;fillColor=#f8cecc;labelPosition=right;align=left;spacingLeft=15;" value="Сервер Mail (DMZ)" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="420.6" as="geometry" />
+        </mxCell>
+        <mxCell id="srv4" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.server;fillColor=#f8cecc;labelPosition=right;align=left;spacingLeft=15;" value="Сервер FTP (DMZ)" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="391" as="geometry" />
+        </mxCell>
+        <mxCell id="srv3" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.server;fillColor=#f8cecc;labelPosition=right;align=left;spacingLeft=15;" value="Сервер Web (DMZ)" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="361.40000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="srv2" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.server;fillColor=#dae8fc;labelPosition=right;align=left;spacingLeft=15;" value="Сервер Backup (Файловый, печать)" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="331.8" as="geometry" />
+        </mxCell>
+        <mxCell id="srv1" parent="rack" style="strokeColor=#666666;shape=mxgraph.rack.general.server;fillColor=#dae8fc;labelPosition=right;align=left;spacingLeft=15;" value="Сервер Main (DHCP/DNS, контроллер домена)" vertex="1">
+          <mxGeometry height="29.6" width="178" x="33" y="302.2" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="rack" style="strokeColor=#666666;shape=mxgraph.rackGeneral.plate;fillColor=#e8e8e8;labelPosition=right;align=left;spacingLeft=15;" value="Заглушки" vertex="1">
+          <mxGeometry height="148" width="178" x="33" y="494.6" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
